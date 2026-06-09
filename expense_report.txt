@@ -1,0 +1,15 @@
+===================================
+       EXPENSE SUMMARY REPORT
+Generated: 2026-06-09
+===================================
+Total records       : 2
+Total spending      : $107.45
+
+--- Spending by Category ---
+Food                : $     87.45
+Transport           : $     20.00
+
+--- This Month (2026-06) ---
+Records this month  : 2
+Spending this month : $107.45
+===================================
